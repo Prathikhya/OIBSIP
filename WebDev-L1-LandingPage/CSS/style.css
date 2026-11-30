@@ -288,10 +288,10 @@ color: var(--platinum);
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  margin: 3rem;
+  margin: -4rem var(--space-side) 2rem;
   padding: .7rem;
   position: relative;
-  top: -6rem;
+  /* top: -6rem; */
   z-index: 5;
   background: var(--frosted-blue);
   border-radius: 1rem;
@@ -337,11 +337,14 @@ color: var(--platinum);
 /* Page contents */
 /* Collections Section */
 
+.collections{
+  margin: var(--space-side);
+}
+
 .collection-title{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 1rem;
 }
 
 .collection-title h5{
@@ -352,21 +355,36 @@ color: var(--platinum);
 .collection-title a{
   text-decoration: none;
   font-size: 1rem;
+  font-weight: 500;
+  color: var(--punch-red);
 }
 
 /* Collections cards */
-.collection-cards{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin:  1rem;
-  color: var(--platinum);
+.collection{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
 }
 
-
-.collection-cards .card img{
+.collection-card img{
   object-fit: cover;
-  height: 200px;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem 0;
+  
+}
+
+@media (max-width: 992px) {
+  .collection-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* phone: 1 column */
+@media (max-width: 576px) {
+  .collection-cards {
+    grid-template-columns: 1fr;
+  }
 }
   
 .card-arrow{
