@@ -16,19 +16,15 @@
 --frosted-blue: #a8dadcff;
 --cerulean: #457b9dff;
 --oxford-navy: #1d3557ff;
-   /* --platinum: #e7ecefff;
-  --dusk-blue: #274c77ff;
-  --steel-blue: #6096baff;
-  --icy-blue: #a3cef1ff;
-  --grey-olive: #8b8c89ff; */
+
 
   /* typography & spacing */
   --font: "Poppins", sans-serif;
-  --space-side: 4rem;
+  --space-side: clamp(1rem, 4vw, 4rem);;
 }
 
 @media (max-width: 576px) {
-  :root { --side-space: 1rem; }
+  :root { --space-side: 1rem; }
 }
 
 /* reset */
@@ -46,6 +42,7 @@
 /* base */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
 }
 
 body {
@@ -155,16 +152,7 @@ input {
 
 .icons a:hover{
   color: var(--cerulean);
-  box-shadow:  #ccd0e6;
 }
-
-/* .nav-bottom {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-z-index: 1000;
-} */
 
 .navlinks{
   background: var(--primary);
@@ -191,9 +179,7 @@ z-index: 1000;
 .navlinks a:hover{
   color: var(--honeydew);
   border-bottom: 0.2rem solid var(--frosted-blue);
-  box-shadow:  0 -1px 0 rgba(255, 255, 255, 0.8);
 }
-
 
 .navlinks li{
   font-size: clamp(.7rem, 1vw, 1.2rem);
@@ -206,7 +192,7 @@ z-index: 1000;
 .hero{
   min-height: 90vh;
   min-height: 90dvh;
-  padding: 4rem;
+  padding: 4rem var(--space-side);
   background: linear-gradient(90deg, rgba(10, 10, 40, 0.95) 0%, rgba(10,10,40, 0.6) 50%, rgba(10, 10, 40, 0.1) 100%), url('../images/bts.jpg') center/cover no-repeat;
   color: var(--white);
   position: relative;
@@ -257,6 +243,7 @@ z-index: 1000;
 .features .features-container{
   display: flex;
   justify-content: start;
+  flex-wrap: wrap;
   align-items: center;
 
 }
@@ -316,7 +303,7 @@ color: var(--platinum);
   padding: 0.4rem;
   object-fit: cover;
   border-radius: 50%;
-  /* background: var(--muted); */
+
 }
 
 .category span {
@@ -338,7 +325,7 @@ color: var(--platinum);
 /* Collections Section */
 
 .collections{
-  margin: var(--space-side);
+  margin: 2rem var(--space-side);
 }
 
 .collections-title{
@@ -422,20 +409,23 @@ color: var(--platinum);
 }
 
 @media (max-width: 992px) {
-  .collection-card {
+  .collection {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 /* phone */
 @media (max-width: 576px) {
-  .collection-card {
+  .collection {
     grid-template-columns: 1fr;
   }
 }
 
 /* Recommended parts */
+
 /* Recommended title part */
+
+
 .recommended-title {
   display: flex;
   justify-content: space-between;
@@ -481,6 +471,7 @@ color: var(--platinum);
 }
 
 .recommended-card{
+  position: relative;
   flex: 0 0 12rem;
   border: none;
   border-radius: 1rem;
@@ -541,22 +532,6 @@ color: var(--platinum);
   color: #ff5a4e;
 }
 
-.recommended-slider > i {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 1.8rem;
-  color: var(--dusk-blue);
-  background: white;
-  border-radius: 50%;
-  cursor: pointer;
-  z-index: 5;
-}
-
-.recommended-slider .left  { left: -1rem; }
-.recommended-slider .right { right: -1rem; }
-
-
 
 /* LimitedTimeOffers*/
 .LimitedTimeOffers{
@@ -564,6 +539,12 @@ color: var(--platinum);
   display: grid;
   grid-template-columns: 1fr 2fr 1fr;
   gap: 1.5rem;
+  
+}
+@media (max-width:992px) {
+  .LimitedTimeOffers{
+    grid-template-columns: 1fr;
+  }
   
 }
 
@@ -870,24 +851,24 @@ color: var(--platinum);
 }
 
 
-/* part-4  starts*/
-.part4{
-  padding: 1rem;
+/* Extra info*/
+/* .Extra-info{
+  margin: 1rem var(--space-side);
   
 }
 
-.news{
-  background-color: var(--dusk-blue);
+.info-card {
+  background-color: var(--frosted-blue);
   color: white;
   border-radius: 1.2rem;
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;   
-  
-  /* use "wrap" if you want them to drop to the next line on small screens */
+  flex-wrap: wrap;  
   gap: 1rem;
   padding: 1rem;
 }
+
+
 .rewards,
 .picks,
 .gift-cards,
@@ -895,7 +876,6 @@ color: var(--platinum);
   display: flex;
   gap: .5rem;
   flex: 1;    
-  /* all four share the width equally */
 }
 
 
@@ -903,7 +883,7 @@ color: var(--platinum);
   width: 6rem;
   flex-shrink: 0;   
   border-radius: 1rem;
-  /* stops the image from squishing */
+  
 }
 
 .news h5{
@@ -915,14 +895,14 @@ color: var(--platinum);
 .news p{
   font-size: 0.7rem;
   font-weight: 600;
-}
+} */
 
 /* part 5 */
 
 
-/* ===== reviews ===== */
-.part5 {
-  padding: 2rem 3rem 1rem;
+/* shoppers reviews */
+.Shoppers-reviews {
+  margin: 1rem var(--space-side);
 }
 
 .reviews-title {
@@ -985,14 +965,14 @@ color: var(--platinum);
   line-height: 1.4;
 }
 
-/* ===== newsletter ===== */
-.part6 {
+/*  newsletter  */
+.newsletter {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
   flex-wrap: wrap;
-  margin: 1rem 3rem 1rem;
+  margin: 1rem var(--space-side);
   padding: 1rem 1.5rem;
   background: white;
   border: 1px solid #e3e6f3;
@@ -1089,7 +1069,7 @@ color: var(--platinum);
   color: white;
 }
 
-/* ===== footer ===== */
+/*  footer  */
 .site-footer {
   background: var(--primary, #0f1033);
   color: rgba(255, 255, 255, 0.8);
@@ -1205,8 +1185,6 @@ color: var(--platinum);
 }
 
 @media (max-width: 576px) {
-  .part5, .site-footer { padding-left: 1rem; padding-right: 1rem; }
-  .part6 { margin: 1rem; }
   .footer-top { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; text-align: center; }
 }

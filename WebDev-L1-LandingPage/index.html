@@ -51,12 +51,12 @@
 
     <nav class="navlinks">
           <ul>
-            <li><a href="#" id="">Home</a></li>
-            <li><a href="#" id="">Caterogies</a></li>
-            <li><a href="#" id="">Collections</a></li>
-            <li><a href="#" id="">Deals</a></li>
-            <li><a href="#" id="">Creators</a> </li>
-            <li><a href="#" id="">Gift Cards</a> </li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#collections" >Collections</a></li>
+            <li><a href="#deals" >Deals</a></li>
+            <li><a href="#recommended">Recommended</a> </li>
+            <li><a href="#gift-cards" >Gift Cards</a> </li>
           </ul>
     </nav>
 
@@ -66,7 +66,7 @@
   <main>
 
     <!-- hero section get started and others -->
-    <section class="hero">
+    <section class="hero" id="home" aria-label="Hero section with shopping call to action">
   
       <div class="hero-content">
         <h1>
@@ -101,7 +101,6 @@
         </div>
       </div>
     </section>
-
 
     <!-- categories sections -->
     <section class="categories" id="categories" aria-label="Shop by category">
@@ -140,7 +139,7 @@
     </section>
 
     <!-- Collections Sections -->
-    <section class="collections">
+    <section class="collections" id="collections" aria-label="Interactive collections of products">
 
         <div class="collections-title">
           <h2>Interactive Collections</h2>
@@ -158,7 +157,7 @@
             <div class="collection-info">
               <h3 class="collection-title">Tech Essentials</h3>
               <span class="collection-sub">Upgrade Your World</span>
-              <a href="" class="collection-link" aria-label="Shop Tech Essentials">
+              <a href="#" class="collection-link" aria-label="Shop Tech Essentials">
                 <i class="fa-solid fa-circle-chevron-right collection-arrow"></i>
               </a>
             </div>
@@ -172,7 +171,7 @@
             <div class="collection-info">
               <h3 class="collection-title">Glow Up</h3>
               <span class="collection-sub">Beauty Picks</span>
-              <a href="" class="collection-link" aria-label="Shop Glow Up"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
+              <a href="#" class="collection-link" aria-label="Shop Glow Up"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
             </div>
           </li>
           <li class="collection-card">
@@ -181,7 +180,7 @@
             <div class="collection-info">
               <h3 class="collection-title">Home Vibes</h3>
               <span class="collection-sub">Stylish Living</span>
-              <a href="" class="collection-link" aria-label="Shop Home Vibes"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
+              <a href="#" class="collection-link" aria-label="Shop Home Vibes"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
             </div>
           </li>
 
@@ -191,7 +190,7 @@
             <div class="collection-info">
               <h3 class="collection-title">Street Style</h3>
               <span class="collection-sub">Fashion Forward</span>
-              <a href="" class="collection-link" aria-label="Shop Street Style"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
+              <a href="#" class="collection-link" aria-label="Shop Street Style"><i class="fa-solid fa-circle-chevron-right collection-arrow"></i></a>
             </div>
 
           </li>
@@ -200,7 +199,7 @@
     </section>
 
     <!-- Recommended Sections -->
-    <section class="recommended">
+    <section class="recommended" id="recommended" aria-label="Recommended products for you">
 
         <div class="recommended-title">
           <h2>Recommended For You</h2>
@@ -325,13 +324,13 @@
             
           </ul>
           
-          <a href="#" class="recommended-arrows"><i class="fa-solid fa-circle-chevron-right left"></i></a>
+          <a href="#" class="recommended-arrows"><i class="fa-solid fa-circle-chevron-right"></i></a>
         </div>
 
     </section>
 
     <!-- Limited Time Offers Section -->
-    <section class="LimitedTimeOffers">
+    <section class="LimitedTimeOffers"  id="deals" aria-label="Limited time offers and trending products">
 
       <!-- left: trending  card -->
       <div class="trending-card">
@@ -463,8 +462,8 @@
     </section>
 
 
-    <div class="part4">
-      <div class="card news">
+    <!-- <section class="Extra-info">
+      <div class="card info-card">
 
         <div class="rewards">
           <img src="images/bts.jpg" alt="" class="card-img-top" />
@@ -502,11 +501,11 @@
         </div>
 
       </div>
-    </div>
+    </Section> -->
 
 
-    <!-- reviews -->
-    <section class="part5">
+    <!-- Shoppers reviews -->
+    <section class="Shoppers-reviews">
       <div class="reviews-title">
         <h5>What Shoppers Say</h5>
         <a href="#">View All Reviews</a>
@@ -552,7 +551,8 @@
     </section>
 
     <!-- newsletter -->
-    <section class="part6">
+    <section class="newsletter">
+
       <div class="news-text">
         <i class="fa-regular fa-envelope"></i>
         <div>
@@ -577,13 +577,14 @@
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- footer -->
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <span class="footer-logo">YourBrand</span>
+        <span class="footer-logo">BuyIT</span>
         <p>Your world. Your style.<br>Your shopping destination.</p>
       </div>
 
@@ -637,13 +638,6 @@
     </div>
   </footer>
 
-
-
-  </div>
-
-
-  </section>
-  </main>
 
   <!-- Bootstrap Javascript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
