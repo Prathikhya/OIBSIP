@@ -558,16 +558,23 @@ color: var(--platinum);
 
 
 
-/* ===== part 3 layout ===== */
-.part3 {
+/* LimitedTimeOffers*/
+.LimitedTimeOffers{
+  margin: 1rem var(--space-side);
   display: grid;
   grid-template-columns: 1fr 2fr 1fr;
   gap: 1.5rem;
-  padding: 1rem;
+  
 }
 
+/* phone */
+@media (max-width: 576px) {
+  .LimitedTimeOffers {
+    grid-template-columns: 1fr;
+  }
+}
 
-/* ===== trending ===== */
+/* trending  */
 .trending-card {
   padding: 1.2rem;
   min-height: 340px;
@@ -584,7 +591,7 @@ color: var(--platinum);
   margin-bottom: 1rem;
 }
 
-.trending-header h5 {
+.trending-header h3 {
   margin: 0;
   font-size: 1rem;
   font-weight: 600;
@@ -593,6 +600,7 @@ color: var(--platinum);
 .trending-header a {
   font-size: 0.8rem;
   text-decoration: none;
+  color: var(--punch-red);
 }
 
 .trending-list {
@@ -623,24 +631,27 @@ color: var(--platinum);
   border-radius: 8px;
   background: white;
 }
+.trending-item .info {
+  flex: 1;
+}
 
 .trending-item .info p {
-  margin: 0;
+  margin-bottom: .5rem;
   font-size: 0.8rem;
   line-height: 1.3;
 }
 
-.trending-item .card-rating {
-  float: none;
+.trending-item .time-rating {
+  float: right;
   font-size: 0.75rem;
   margin-top: 0.2rem;
 }
 
-.trending-item .card-rating i {
+.trending-item .time-rating i {
   color: #f5b301;
 }
 
-/* ===== sale card ===== */
+/*  sale card  */
 .sale-card {
   min-height: 340px;
   border: none;
@@ -678,14 +689,14 @@ color: var(--platinum);
   margin-bottom: 0.8rem;
 }
 
-.sale-overlay .card-title {
+.sale-overlay .sale-title {
   font-size: 2.2rem;
   font-weight: 700;
   line-height: 1.1;
   margin-bottom: 0.6rem;
 }
 
-.sale-overlay .card-text {
+.sale-overlay .sale-text {
   margin-bottom: 1.2rem;
   color: rgba(255, 255, 255, 0.9);
 }
@@ -726,8 +737,8 @@ color: var(--platinum);
   background: rgba(255, 255, 255, 0.15);
 }
 
-/* ===== flash offers ===== */
-/* ===== flash offers (slider) ===== */
+/* flash offers  */
+/* flash offers (slider)  */
 .flash-card {
   position: relative;
   min-height: 340px;
@@ -749,7 +760,6 @@ color: var(--platinum);
   height: 100%;
 }
 
-/* picture covers the whole slide */
 .flash-img {
   position: absolute;
   inset: 0;
@@ -775,7 +785,6 @@ color: var(--platinum);
   );
 }
 
-/* fixed title + countdown on top of the slides */
 .flash-header {
   position: absolute;
   top: 1.2rem;
@@ -811,7 +820,7 @@ color: var(--platinum);
 .time-box strong { font-size: 1.2rem; }
 .time-box span   { font-size: 0.6rem; letter-spacing: 0.05rem; }
 
-/* product text */
+
 .flash-name {
   font-size: 0.9rem;
   margin: 0 0 0.3rem;
@@ -840,7 +849,6 @@ color: var(--platinum);
   font-weight: 600;
 }
 
-/* turn Bootstrap's bar indicators into small dots */
 .flash-dots {
   margin: 0 0 0.7rem;
 }
