@@ -388,7 +388,7 @@ color: var(--platinum);
   padding: 1rem;
   color: var(--honeydew);
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 60%);
-  pointer-events: none;
+
 }
 
 .collection-title{
@@ -400,7 +400,8 @@ color: var(--platinum);
 .collection-sub {
   margin: 0;
   font-size: 0.85rem;
-}
+} 
+
 .collection-link::after {
   content: "";
   position: absolute;
@@ -412,9 +413,13 @@ color: var(--platinum);
   bottom: 0.9rem;
   right: 0.9rem;
   font-size: 1.6rem;
-  color: var(--cerulean);
+  color: var(--honeydew);
+  transition: transform 0.2s;
 }
 
+.collection-info:hover .collection-arrow {
+  transform: translateX(3px);
+}
 
 @media (max-width: 992px) {
   .collection-card {
@@ -422,43 +427,51 @@ color: var(--platinum);
   }
 }
 
-/* phone: 1 column */
+/* phone */
 @media (max-width: 576px) {
   .collection-card {
     grid-template-columns: 1fr;
   }
 }
-  
 
-
-/* part2 */
-/* section wrapper */
-
-.title {
+/* Recommended parts */
+/* Recommended title part */
+.recommended-title {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
+  margin: 1rem var(--space-side) 0.5rem;
 }
 
-.title h5 {
-  font-weight: 600;
-  
+.recommended-title h2{
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
-.title a {
+.recommended-title a{
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--punch-red);
 }
 
-/* slider: reference box for the arrows */
-.part2-slider {
-  margin: 1rem;
-  position: relative;
+/* Recommended cards */
+.recommended-slider {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding:  1rem;
+}
+.recommended-arrows {
+  font-size: 1.5rem;
+  color: var(--dusk-blue);
+
 }
 
-/* scrolling row of cards */
-.part2-card {
+.recommended-cards {
   display: flex;
   gap: 1rem;
   overflow-x: auto;
@@ -467,35 +480,30 @@ color: var(--platinum);
   scrollbar-width: none;
 }
 
-/* .part2-card::-webkit-scrollbar {
-  display: none;
-} */
-
-/* cards */
-.part2-card .card {
+.recommended-card{
   flex: 0 0 12rem;
   border: none;
-  border-radius: 12px;
+  border-radius: 1rem;
   box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px;
   overflow: hidden;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.part2-card .card:hover {
+.recommended-card:hover {
   transform: translateY(-5px);
   box-shadow: rgba(0, 0, 0, 0.25) 0px 8px 16px;
 }
 
-.part2-card .card-img-top {
+.recommended-img {
   height: 150px;
   object-fit: cover;
 }
 
-.part2-card .card-body {
-  padding: 0.75rem;
+.recommended-body {
+  padding: .7rem;
 }
 
-.part2-card .card-text {
+.card-text {
   font-size: 0.85rem;
   font-weight: 500;
   margin-bottom: 0.4rem;
@@ -514,8 +522,7 @@ color: var(--platinum);
   color: #f5b301;
 }
 
-/* heart: shrink Bootstrap's full-card overlay to a small corner icon */
-.part2-card .card-img-overlay {
+.recommended-card .card-img-overlay {
   top: 0.75rem;
   right: 0.75rem;
   bottom: auto;
@@ -530,12 +537,11 @@ color: var(--platinum);
   color: aliceblue;
 }
 
-.part2-card .card-img-overlay:hover {
+.recommended-card .card-img-overlay:hover {
   color: #ff5a4e;
 }
 
-/* arrows */
-.part2-slider > i {
+.recommended-slider > i {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -547,8 +553,8 @@ color: var(--platinum);
   z-index: 5;
 }
 
-.part2-slider .left  { left: -1rem; }
-.part2-slider .right { right: -1rem; }
+.recommended-slider .left  { left: -1rem; }
+.recommended-slider .right { right: -1rem; }
 
 
 
